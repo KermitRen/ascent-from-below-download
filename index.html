@@ -1,11 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <p>Ascent From Below</p>
+
+    <div id="main-container">
+
+        <p id="title">Ascent From Below</p>
+
+        <div id="content-container">
+
+            <div id="left-container">
+
+                <div class="section">
+                    <p class="section-header">Controls</p>
+                    <hr class="section-header-divider">
+                    <p class="control">Arrow Keys <span class="control-arrow">▶</span> Navigation</p>
+                    <p class="control">Q <span class="control-arrow">▶</span> Accept / Enter</p>
+                    <p class="control">W <span class="control-arrow">▶</span> Cancel / Back</p>
+                </div>
+
+                <div class="section">
+                    <p class="section-header">Downloads</p>
+                    <hr class="section-header-divider">
+
+                    <div class="version-block">
+                        <p class="version">V 2.0</p>
+
+                        <div class="os-container">
+                            <p class="os-name">Windows</p>
+                            <div class="download-container">
+                                <a class="download-link" href="Example.exe">Installer</a>
+                                <a class="download-link" href="Example.exe">Zip</a> 
+                            </div>
+                        </div>
+
+                        <div class="os-container">
+                            <p class="os-name">Mac</p>
+                            <div class="download-container">
+                                <a class="download-link" href="Example.exe">Zip</a> 
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div id="right-container">
+                <img class="game-image" src="img_1.png">
+                <img class="game-image" src="img_2.png">
+                <img class="game-image" src="img_3.png">
+            </div>
+        </div>
+
+    </div>
+    
 </body>
+
 </html>
